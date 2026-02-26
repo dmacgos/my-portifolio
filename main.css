@@ -13,7 +13,6 @@ html {
     --primaria: #2647d6;
     --secundaria: #fda400;
     --escuro: #f3e6c3;
-    --maisEscuro: #000000;
     --claro: #3066fa;
     --vidro: rgba(255, 255, 350, 0.5)
 }
@@ -237,8 +236,7 @@ h1 {
     opacity: 0.5;
     background: 
     radial-gradient(circle at 10% 20%, var(--primaria) 0%, transparent 20%), 
-    radial-gradient(circle at 90% 80%, var(--secundaria) 0%, transparent 20%) ,
-    var(--maisEscuro);
+    radial-gradient(circle at 90% 80%, var(--secundaria) 0%, transparent 20%);
 }
 
 @keyframes flutuar {
