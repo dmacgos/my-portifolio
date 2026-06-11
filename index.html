@@ -56,26 +56,32 @@ Com domínio de Inglês Intermediário/Avançado, busco minha primeira oportunid
         <h2 class="projetos-titulo">Meus Projetos</h2>
         <div class="projetos-caixa">
             <div class="projetos-card">
-                <img src="./img/foto1.jpg" alt="Projeto 1" class="projetos-imagem">
+                <img src="./img/foto1.png" alt="Projeto 1" class="projetos-imagem">
                 <div class="caixa-textos-projeto">
-                    <h3 class="info-projetos">Ainda nao Sei</h3>
-                    <p class="paragrafo-projetos">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Tenetur voluptatem est inventore delectus totam, laborum illo voluptatum, debitis quis quos in nesciunt aperiam. Perferendis, officia quas! Quibusdam voluptatum praesentium dicta?</p>
+                    <h3 class="info-projetos">Fórum Hub API</h3>
+                    <p class="paragrafo-projetos">Uma API REST desenvolvida com foco em boas práticas de arquitetura e segurança, utilizando o ecossistema Java e Spring Boot para gerenciar discussões em comunidades acadêmicas. O projeto demonstra domínio em estruturação por camadas (Controller, Service e Repository), implementando uma autenticação robusta via Tokens JWT e persistência de dados com JPA/Hibernate. Através do uso estratégico de DTOs para entrada e saída de dados, validação rigorosa de informações e um sistema de tratamento global de exceções, a aplicação garante um fluxo de dados limpo e seguro, unindo a automação do ciclo de vida de tópicos a uma base técnica escalável e alinhada aos padrões modernos de desenvolvimento Back-End.</p>
+
+                    <a href="https://github.com/dmacgos/forumHub" target="_blank" class="botao-repositorio">Acesse o Repositório</a>
                 </div>
             </div>
 
             <div class="projetos-card">
                 <img src="./img/foto2.png" alt="Projeto 2" class="projetos-imagem">
                 <div class="caixa-textos-projeto">
-                    <h3 class="info-projetos">Conversor de Moedas</h3>
-                    <p class="paragrafo-projetos">Um conversor de moedas baseado em console que disponibilize uma lista com no mínimo 6 tipos de conversões. A aplicação deve consumir dados de uma API em tempo real para processar os valores escolhidos e oferecer uma funcionalidade para visualização do histórico de transações realizadas.</p>
+                    <h3 class="info-projetos">Catálogo de Livros</h3>
+                    <p class="paragrafo-projetos">Sistema de gerenciamento de biblioteca que integra a API Gutendex à persistência local. A aplicação consome dados em tempo real, processa arquivos JSON com Jackson e armazena as informações em um banco PostgreSQL via Spring Data JPA. Permite consultas avançadas por console, como filtros de autores por período e idiomas, unindo a agilidade das requisições externas à robustez de um banco relacional.</p>
+
+                    <a href="https://github.com/dmacgos/literalura" target="_blank" class="botao-repositorio">Acesse o Repositório</a>
                 </div>
             </div>
 
             <div class="projetos-card">
                 <img src="./img/foto3.png" alt="Projeto 3" class="projetos-imagem">
                 <div class="caixa-textos-projeto">
-                    <h3 class="info-projetos">Amigo secreto</h3>
-                    <p class="paragrafo-projetos">Neste projeto, implementei toda a lógica do jogo Amigo Secreto utilizando JavaScript e personalizei o HTML e CSS para criar uma interface mais agradável e funcional.</p>
+                    <h3 class="info-projetos">Conversor de Moedas</h3>
+                    <p class="paragrafo-projetos">Um conversor de moedas baseado em console que disponibilize uma lista com no mínimo 6 tipos de conversões. A aplicação deve consumir dados de uma API em tempo real para processar os valores escolhidos e oferecer uma funcionalidade para visualização do histórico de transações realizadas.</p>
+
+                    <a href="https://github.com/dmacgos/Conversor" target="_blank" class="botao-repositorio">Acesse o Repositório</a>
                 </div>
             </div>
         </div>
@@ -98,6 +104,19 @@ Com domínio de Inglês Intermediário/Avançado, busco minha primeira oportunid
         </form>
     </section> 
 
+    <footer class="rodape">
+    <div class="rodape-conteudo">
+        <p>&copy; 2026 Daniel Macedo Gomes | Desenvolvedor Back-End</p>
+        <div class="rodape-links">
+            <a href="https://www.linkedin.com/in/danielmacedogomes" target="_blank" rel="noopener noreferrer" class="link-linkedin">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                    <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/>
+                </svg>
+                LinkedIn
+            </a>
+        </div>
+    </div>
+</footer>
 
     <script>
         function enviarWhats(event){
@@ -105,7 +124,7 @@ Com domínio de Inglês Intermediário/Avançado, busco minha primeira oportunid
 
             const nome = document.getElementById('nome').value;
             const mensagem = document.getElementById('mensagem').value;
-            const telefone = '5521996473003';
+            const telefone = '552197174-3775';
 
             const texto = `Olá me chamo ${nome}! ${mensagem}`
             const msgFormatada = encodeURIComponent(texto)

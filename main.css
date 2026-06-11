@@ -76,6 +76,8 @@ body {
     border-radius: 50%;
     border: 4px solid var(--vidro);
     animation: flutuar 5s ease-in-out infinite;
+    object-fit: cover;
+    object-position: center;
 }
 
 h1 {
@@ -126,6 +128,7 @@ h1 {
     gap: 2rem;
     max-width: 1200px;
     margin: 0 auto;
+    align-items: stretch;
 }
 
 .projetos-card {
@@ -136,6 +139,9 @@ h1 {
     overflow: hidden;
     transition: all 0.5s ease;
     cursor: pointer;
+    display: flex;
+    flex-direction: column; 
+    height: 100%;
 }
 
 .projetos-titulo {
@@ -157,15 +163,55 @@ h1 {
 
 .caixa-textos-projeto {
     padding: 1.5rem;
+    display: flex;
+    flex-direction: column; 
+    height: 100%;
 }
 
 .paragrafo-projetos {
     color: rgba(75, 75, 75, 0.8);
     line-height: 1.25rem;
+    margin-bottom: 20px;
+    max-height: 120px;    
+    overflow-y: auto;    
+    padding-right: 10px;
+}
+
+.paragrafo-projetos::-webkit-scrollbar {
+    width: 6px;
+}
+
+.paragrafo-projetos::-webkit-scrollbar-thumb {
+    background: var(--primaria);
+    border-radius: 10px;
+}
+
+.paragrafo-projetos::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.05);
 }
 
 .info-projetos {
     margin-bottom: 5px;
+}
+
+.botao-repositorio {
+    margin-top: auto; /* Empurra o botão para o rodapé do card */
+    display: inline-block;
+    padding: 10px 20px;
+    background: linear-gradient(45deg, var(--primaria), var(--secundaria));
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    text-align: center;
+    transition: transform 0.3s ease, filter 0.3s ease;
+    width: fit-content;
+}
+
+.botao-repositorio:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.2);
 }
 
 .contatos {
@@ -209,7 +255,7 @@ h1 {
 }
 
 .botao-form {
-    color: var(--claro);
+    color: white;
     background: linear-gradient(45deg, var(--primaria), var(--secundaria) );
     padding: 1rem 2rem;
     border: none;
@@ -226,6 +272,55 @@ h1 {
 
 }
 
+.rodape {
+    padding: 3rem 2rem;
+    background: #f3e6c3; 
+    backdrop-filter: blur(10px);
+    border-top: 1px solid var(--vidro);
+    margin-top: 4rem;
+}
+
+.rodape-conteudo {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    text-align: center;
+}
+
+.rodape-conteudo p {
+    color: var(--claro);
+    font-weight: 500;
+    opacity: 0.8;
+}
+
+.link-linkedin {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0.8rem 1.5rem;
+    text-decoration: none;
+    color: white; 
+    font-weight: bold;
+    border-radius: 50px;
+    background: linear-gradient(45deg, var(--primaria), var(--secundaria));
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.link-linkedin:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(38, 71, 214, 0.4);
+    filter: brightness(1.1);
+}
+
+@media (max-width: 600px) {
+    .rodape-conteudo {
+        gap: 1rem;
+    }
+}
+
 .particulas {
     position: fixed;
     top: 0;
@@ -236,7 +331,7 @@ h1 {
     opacity: 0.5;
     background: 
     radial-gradient(circle at 10% 20%, var(--primaria) 0%, transparent 20%), 
-    radial-gradient(circle at 90% 80%, var(--secundaria) 0%, transparent 20%);
+    radial-gradient(circle at 90% 80%, var(--secundaria) 0%, transparent 20%);               
 }
 
 @keyframes flutuar {
